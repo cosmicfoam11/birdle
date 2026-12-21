@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="510" viewBox="0 0 520 510" fill="none">
+  <defs>
+    <pattern id="paper" width="17" height="19" patternUnits="userSpaceOnUse">
+      <path stroke="#e0d5a0" stroke-opacity=".13" stroke-linecap="round" d="M2 4h.3m8 7h.5m4-9h.4M5 17h.3m9-1h.2"/>
+    </pattern>
+    <pattern id="bird-grain" width="8" height="9" patternUnits="userSpaceOnUse">
+      <path stroke="#866f2f" stroke-opacity=".25" stroke-linecap="round" d="M2 2h.3m3 4h.5m2-5h.4"/>
+    </pattern>
+    <path id="bird" d="M168 304c19-15 25-27 40-49 13-20 30-31 52-38 12-4 22-12 26-25 5-19 17-40 41-43 24-3 44 14 45 35l27 12-30 9c-1 47-29 84-70 103-22 11-51 11-76 4l-34 13-39 17 18-38Z"/>
+    <g id="sprig">
+      <path d="M6 167C69 129 90 65 95 5" stroke="#b09c63" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M40 140c-28 4-44-4-50-25 23-4 40 6 50 25Zm17-18c-19-6-32-23-29-43 25 8 30 22 29 43Zm14-21c-17-7-22-31-15-49 18 10 25 28 15 49Zm13-25c-12-10-16-31-4-48 14 10 16 31 4 48Zm10-35c-4-13 2-28 13-35 7 14 3 27-13 35Z" fill="#658466"/>
+      <path d="M40 141c24 7 47 3 62-19-25-9-48 4-62 19Zm19-20c28 5 48-4 54-25-25-3-42 6-54 25Zm15-23c25 1 43-12 44-32-24 2-36 13-44 32Zm10-25c26-3 37-17 37-34-19 3-35 17-37 34Z" fill="#809773"/>
+    </g>
+  </defs>
+  <path fill="#213e32" d="M0 0h520v510H0z"/>
+  <path fill="url(#paper)" d="M0 0h520v510H0z"/>
+  <circle cx="270" cy="234" r="151" stroke="#9b9870" stroke-opacity=".54" stroke-dasharray="1 5"/>
+  <circle cx="270" cy="234" r="131" fill="#345345" stroke="#6a8061" stroke-opacity=".8"/>
+  <circle cx="270" cy="234" r="130" fill="url(#paper)"/>
+  <path d="M79 323c-2-112 96-202 221-205 95-2 152 39 153 90 1 65-97 119-210 133-54 6-92-.8-122-15" stroke="#a49d6a" stroke-dasharray="3 7" opacity=".5"/>
+  <use href="#sprig" transform="translate(405 399) rotate(-10) scale(1.25) translate(0 -167)" opacity=".8"/>
+  <use href="#sprig" transform="translate(108 196) rotate(171) scale(.84) translate(0 -167)" opacity=".62"/>
+  <use href="#sprig" transform="translate(24 402) rotate(-38) scale(.69) translate(0 -167)" opacity=".9"/>
+  <path stroke="#cbb784" stroke-width="1.5" stroke-linecap="round" d="M91 382c66-47 138-51 218-46 52 3 82 2 124-15m-103 16c25 5 39 16 50 26m-176-27c-20-3-34-10-41-18"/>
+  <path stroke="#e0bc69" stroke-width="3.2" stroke-linecap="round" d="M268 303l-9 31m31-32-9 33m-22-3-10 5m11-5 8 5m13-3-8 5m9-5 8 5"/>
+  <use href="#bird" fill="#eac974" stroke="#192f27" stroke-width="3" stroke-linejoin="round"/>
+  <use href="#bird" fill="url(#bird-grain)"/>
+  <path d="M296 209c21-8 44-2 52 16-10 43-56 79-98 74 21-12 25-26 26-43 2-19 7-37 20-47Z" fill="#f5df9c"/>
+  <path d="M164 306c25-29 45-61 82-72 24-7 47-3 52 12 5 19-23 38-49 46-27 8-42 4-85 14Z" fill="#aa7750" stroke="#624e36" stroke-width="1.5"/>
+  <path d="M170 303c33-16 71-32 110-48-7 12-26 24-47 30m-57 14c9-13 24-27 43-38m-33 37c28-11 52-24 78-41" stroke="#f1c475" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M325 161c18-2 31 7 36 18" stroke="#f9e4a4" stroke-width="2" stroke-linecap="round"/>
+  <path d="m371 185 27 11-28 3Z" fill="#d79954"/>
+  <circle cx="347" cy="183" r="7" fill="#23372b"/><circle cx="349" cy="181" r="2" fill="#fbefd2"/>
+  <path fill="#d4b46b" d="M184 129c1 8 3 10 11 11-8 1-10 3-11 11-1-8-3-10-11-11 8-1 10-3 11-11Zm248 126c1 7 3 9 10 10-7 1-9 3-10 10-1-7-3-9-10-10 7-1 9-3 10-10ZM128 248c1 5 2 6 7 7-5 1-6 2-7 7-1-5-2-6-7-7 5-1 6-2 7-7Z"/>
+  <path stroke="#d0b771" stroke-opacity=".65" stroke-width="2" stroke-linecap="round" d="M403 140h.2m-195-41h.2m-63 196h.2m260-54h.2m-72-116h.2m-192 95h.2m274 74h.2"/>
+</svg>
